@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+  <title>NFT preview card component</title>
+
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: hsl(217, 54%, 11%);
+      font-family: 'Outfit', 'Arial';
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: fit-content;
+      background-color: hsl(216, 50%, 16%);
+      width: 260px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .p1 {
+      color: hsl(0, 0%, 100%);
+      font-weight: 600;
+      margin-top: 20px;
+    }
+
+    .p2 {
+      color: hsl(215, 51%, 70%);
+      margin-top: 3px;
+      font-weight: 300;
+    }
+
+    small {
+      color: hsl(215, 51%, 70%);
+      font-weight: 400;
+    }
+
+    .value {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .values {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .equ_img {
+      width: 260px;
+      height: 260px;
+      border-radius: 10px;
+    }
+
+    .profile_img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 2px solid white;
+      display: flex;
+    }
+
+    .bottom_profile {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    hr {
+      background-color: hsl(215, 32%, 27%);
+      margin: 20px 0px 5px 5px;
+      opacity: 20%;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img class="equ_img" src="images/image-equilibrium.jpg" alt="">
+    <p class="p1">Equilibrium #3429</p>
+    <p class="p2">Our Equilibrium collection promotes balance and calm.</p>
+
+    <div class="value">
+      <div class="values">
+        <img src="images/icon-ethereum.svg" alt="">
+        <small><span style="color: hsl(178, 100%, 50%);">0.041 ETH</span></small>
+      </div>
+      <div class="values">
+        <img src="images/icon-clock.svg" alt="">
+        <small>3 days left</small>
+      </div>
+    </div>
+    <hr size="1">
+    <div class="bottom_profile">
+      <img class="profile_img" src="images/image-avatar.png" alt="">
+      <p><span style="color: hsl(215, 51%, 70%); font-weight: 300;"> Creation of</span><span
+          style="color: white; font-weight: 300;"> Jules Wyvern</span></p>
+    </div>
+  </div>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Afrin R</a>.
+  </div>
+</body>
+
+</html>
